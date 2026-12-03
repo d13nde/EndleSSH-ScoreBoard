@@ -88,7 +88,7 @@ fn parse_args() -> Config {
             "-h" | "--help" => {
                 println!(
                     "Verwendung: endlessh_scoreboard [-l LOG] [-o HTML] [-d TAGE] [-t ANZAHL] [-g MMDB]\n\
-                     Standard:   -l /var/log/endlessh/endlessh.log -o scoreboard.html -d 7 -t 50\n\
+                     Standard:   -l /var/log/endlessh.log -o scoreboard.html -d 7 -t 10\n\
                      GeoIP:      -g sonst automatische Suche nach GeoLite2-Country/City.mmdb"
                 );
                 exit(0);
