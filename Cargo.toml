@@ -1,0 +1,12 @@
+[package]
+name = "endlessh_scoreboard"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+maxminddb = "0.24"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
